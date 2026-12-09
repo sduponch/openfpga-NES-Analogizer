@@ -136,10 +136,10 @@ memory in Duck Hunt, Operation Wolf, Mechanized Attack, Freedom Force and Gumsho
 
 - Select it with **SNAC controller type 20 (JVS)** in `Assets/analogizer/common/analogizer.bin`.
 - Panel: Start = Start, Service or a coin = Select, push 1 = B, push 2 = A, push 3 / 4 = the Pocket's Y / X.
-- **JVS Profile** (Core Settings data slot, `Assets/nes/RndMnkIII.NES_Analogizer/jvs_*.bin`, remembered at the next
+- **JVS Profile** (Core Settings data slot, `Assets/nes/common/jvs_*.bin`, remembered at the next
   start): the cabinet's axes, gun trigger, recoil outputs and init frames, in the 256-byte format of the JVS library
-  (`scripts/jvs_vendor.py`). Reloading it does not reset the game. Shipped: `jvs_vendor.bin` (empty),
-  `jvs_zapper_p1.bin`, `jvs_sega_recoil_test.bin`, `jvs_namco_timecrisis4.bin`.
+  (`scripts/jvs_vendor.py`). Reloading it does not reset the game. The core ships no profile: they come from
+  the [JVS profile library](https://github.com/sduponch/jvs) (`jvs_profiles.zip`, unzipped at the SD card root); `jvs_vendor.bin` is the default.
 - **Use Zapper**: Off, Emulated, SNAC Zapper, **Emulated + recoil**, **Emulated + recoil auto**. With a profile's gun,
   P1's gun is the emulated Zapper on port 2 (its axes aim, its trigger fires), apart from the P1 pad on port 1: the
   panel's buttons without the gun's trigger switches (else a trigger wired to push 1 also pressed B, and Operation
